@@ -100,7 +100,7 @@ export default function App() {
   return (
     <div className="app">
 
-      <h1>JH Sudoku Solver Visualizer</h1>
+      <h1>Sudoku Solver Visualizer</h1>
 
       <SudokuGrid board={board} colors={colors}/>
 
